@@ -1,0 +1,9 @@
+En este código usé las siguientes librerías:
+
+1. discord → Para conectarme a Discord y manejar todo lo relacionado con el bot (mensajes, eventos...)
+
+2. from discord.ext import commands → Para crear comandos tipo %example y %consecuencias de forma sencilla
+
+3. random → Para elegir frases aleatorias de las listas y que el bot no repita siempre la misma
+
+Con estas tres librerías, el bot puede conectarse, leer mensajes, responder con comandos y mandar frases random sin problema
